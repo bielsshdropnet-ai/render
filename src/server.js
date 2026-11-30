@@ -2,7 +2,7 @@ import http from "node:http";
 import httpProxy from "http-proxy";
 
 const PORT = Number(process.env.PORT || 10000);
-const TARGET = process.env.UPSTREAM_URL || "https://cdn.dpnet.online:443";
+const TARGET = process.env.UPSTREAM_URL || "https://render.dpnet.online:443";
 
 const proxy = httpProxy.createProxyServer({
   target: TARGET,
