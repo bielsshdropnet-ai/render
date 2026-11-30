@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dropnet-cdn
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: UPSTREAM_URL
+        value: https://cdn.dpnet.online:443
